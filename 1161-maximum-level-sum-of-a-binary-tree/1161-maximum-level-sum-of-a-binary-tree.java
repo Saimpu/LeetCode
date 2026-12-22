@@ -15,10 +15,7 @@
  */
 class Solution {
     public int maxLevelSum(TreeNode root) {
-        if(root == null){
-            return 0;
-        }
-        Queue<TreeNode> q = new ArrayDeque<>();
+        Queue<TreeNode> q = new LinkedList<>();
         int max = Integer.MIN_VALUE;
         int c = 0;
         int level = 0;
@@ -37,12 +34,10 @@ class Solution {
                     q.offer(node.right);
                 }
             }
-            // System.out.println(sum);
             if(max < sum){
                 max = sum;
                 c = level;
             }
-            System.out.println(max);
         }
         return c;
     }
