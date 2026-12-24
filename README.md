@@ -364,6 +364,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0224-basic-calculator](https://github.com/Saimpu/LeetCode/tree/master/0224-basic-calculator) |
 | [0227-basic-calculator-ii](https://github.com/Saimpu/LeetCode/tree/master/0227-basic-calculator-ii) |
 | [0231-power-of-two](https://github.com/Saimpu/LeetCode/tree/master/0231-power-of-two) |
+| [0319-bulb-switcher](https://github.com/Saimpu/LeetCode/tree/master/0319-bulb-switcher) |
 | [0326-power-of-three](https://github.com/Saimpu/LeetCode/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/Saimpu/LeetCode/tree/master/0342-power-of-four) |
 | [0441-arranging-coins](https://github.com/Saimpu/LeetCode/tree/master/0441-arranging-coins) |
@@ -789,4 +790,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0098-validate-binary-search-tree](https://github.com/Saimpu/LeetCode/tree/master/0098-validate-binary-search-tree) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Saimpu/LeetCode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
