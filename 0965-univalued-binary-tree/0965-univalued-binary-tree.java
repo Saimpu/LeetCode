@@ -15,16 +15,18 @@
  */
 class Solution {
     public boolean isUnivalTree(TreeNode root) {
-        HashSet<Integer> set = new HashSet<>();
-        traverse(root,set);
-        return (set.size()<2)?true:false;
-    }
-    public void traverse(TreeNode root,HashSet<Integer> set){
-        if(root == null){
-            return;
-        }
-        set.add(root.val);
-        traverse(root.left,set);
-        traverse(root.right,set);
+        if(root==null)
+        return true;
+
+        if (root.left != null && root.left.val != root.val)
+        return false;
+
+        if (root.right != null && root.right.val != root.val)
+        return false;
+
+        boolean left=isUnivalTree(root.left);
+        boolean right=isUnivalTree(root.right);
+
+        return left && right;
     }
 }
